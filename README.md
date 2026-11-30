@@ -1,11 +1,13 @@
 # Freemail [![Test](https://github.com/smudge/freemail/actions/workflows/test.yml/badge.svg)](https://github.com/smudge/freemail/actions/workflows/test.yml) [![RubyGems downloads](https://img.shields.io/gem/dt/freemail.svg)](https://rubygems.org/gems/freemail)
 
-A ruby implementation of the npm [freemail](https://github.com/willwhite/freemail) module, which
-provides a database of free and [disposable](http://en.wikipedia.org/wiki/Disposable_email_address)
-email domains.
+A Ruby library for identifying free and disposable email domains.
 
-All credit for `free.txt` and `disposable.txt` goes to the npm
-[freemail](https://github.com/willwhite/freemail) maintainers.
+Originally based on the npm [freemail](https://github.com/willwhite/freemail) module, this library regularly synchronizes domain lists from:
+
+- [freemail](https://github.com/willwhite/freemail) — free email domains.
+- [disposable-email-domains](https://github.com/tompec/disposable-email-domains) — disposable email domains.
+
+Local adjustments preserve compatibility and address inaccuracies.
 
 ## Installation
 

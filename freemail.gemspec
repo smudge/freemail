@@ -9,10 +9,10 @@ Gem::Specification.new do |spec|
   spec.authors       = ['smudge']
   spec.email         = ['nathan@ngriffith.com']
 
-  spec.summary       = %w(A ruby implementation of the npm 'freemail' module)
+  spec.summary       = 'Identify free and disposable email domains'
   spec.description   = <<-END
-    A ruby implementation of the npm 'freemail' module, providing a database of
-    free and disposable email domains.
+    A Ruby library for identifying free and disposable email
+    domains using regularly updated domain lists.
   END
   spec.homepage      = 'https://github.com/smudge/freemail'
   spec.license       = 'MIT'
